@@ -1,0 +1,71 @@
+:root{
+
+--color-Mob: #aaaaaa;
+--color-Tab: #dcff13;
+--color-Laptop: #433aca;
+--color-Desktop: #9900ff;
+
+}
+
+/*Mobile -> 555px
+Tablet -> 768px
+Laptop -> 1000px
+Desktop -> 1200px   */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 38px ;
+    font-family:oswald;
+}
+.container{
+    display: grid;
+  place-items: center;
+
+  background-color: white;
+    height: 100vh;
+}
+
+.text {
+    font-size: 3rem;
+}
+
+
+#size {
+    position: absolute;
+    /* positioning screen size below our main text*/
+    top: 10%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color:red;
+    font-size : 40px;
+}
+
+@media screen and (min-width: 555px) {
+    .container{
+    background-color: var(--color-Mob);
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .container{
+    background-color: var(--color-Tab);
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .container{
+    background-color: var(--color-Laptop);
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .container{
+    background-color: var(--color-Desktop);
+    }
+}
